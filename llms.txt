@@ -1,0 +1,19 @@
+# marketplace-order-ocr-search
+
+> OCR scanned marketplace order documents and index their extracted text for buyer updates.
+
+## What this repository proves
+
+User outcome: A runnable order-document workflow that turns scanned PDFs into buyer-facing states and searchable vectors.
+Use case: marketplace document OCR
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url="https://api.infrai.cc/v1"`
+
+Infrai capabilities used: pdf.ocr, vector.upsert, vector.query
+Runnable entry points: see README.md
+Verification sources: `tests/test_order_document.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
